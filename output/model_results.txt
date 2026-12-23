@@ -1,0 +1,42 @@
+Countries used: 51 of 58 (complete cases)
+
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               coverage   R-squared:                       0.294
+Model:                            OLS   Adj. R-squared:                  0.233
+Method:                 Least Squares   F-statistic:                     6.752
+Date:                Wed, 23 Dec 2026   Prob (F-statistic):           0.000231
+Time:                        13:07:23   Log-Likelihood:                -215.56
+No. Observations:                  51   AIC:                             441.1
+Df Residuals:                      46   BIC:                             450.8
+Df Model:                           4                                         
+Covariance Type:                  HC3                                         
+===============================================================================
+                  coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------
+Intercept      16.9684     32.667      0.519      0.603     -47.059      80.995
+log_gdp        -6.3777      6.475     -0.985      0.325     -19.068       6.312
+hdi             7.2346     64.426      0.112      0.911    -119.037     133.507
+median_age      2.5709      0.852      3.019      0.003       0.902       4.240
+log_density     2.6842      2.654      1.011      0.312      -2.517       7.886
+==============================================================================
+Omnibus:                        0.330   Durbin-Watson:                   1.836
+Prob(Omnibus):                  0.848   Jarque-Bera (JB):                0.441
+Skew:                           0.173   Prob(JB):                        0.802
+Kurtosis:                       2.704   Cond. No.                         640.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+Variance inflation factors
+  log_gdp: 5.71
+  hdi: 7.73
+  median_age: 3.73
+  log_density: 1.23
+
+Spearman correlation with coverage
+gdp           0.11
+hdi           0.19
+median_age    0.30
+density       0.27

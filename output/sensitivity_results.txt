@@ -1,0 +1,30 @@
+Without the two highest median ages
+
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               coverage   R-squared:                       0.126
+Model:                            OLS   Adj. R-squared:                  0.047
+Method:                 Least Squares   F-statistic:                     2.216
+Date:                Wed, 23 Dec 2026   Prob (F-statistic):             0.0827
+Time:                        13:07:23   Log-Likelihood:                -207.06
+No. Observations:                  49   AIC:                             424.1
+Df Residuals:                      44   BIC:                             433.6
+Df Model:                           4                                         
+Covariance Type:                  HC3                                         
+===============================================================================
+                  coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------
+Intercept      33.7416     33.083      1.020      0.308     -31.100      98.584
+log_gdp        -7.3057      6.156     -1.187      0.235     -19.371       4.759
+hdi            25.8766     62.298      0.415      0.678     -96.226     147.979
+median_age      1.7878      0.920      1.943      0.052      -0.016       3.591
+log_density     1.6579      2.719      0.610      0.542      -3.672       6.988
+==============================================================================
+Omnibus:                        0.584   Durbin-Watson:                   1.925
+Prob(Omnibus):                  0.747   Jarque-Bera (JB):                0.660
+Skew:                           0.236   Prob(JB):                        0.719
+Kurtosis:                       2.684   Cond. No.                         623.
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
